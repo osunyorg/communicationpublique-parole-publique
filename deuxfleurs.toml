@@ -371,6 +371,10 @@ from = "/actualites/2024-11-18-le-dialogue-entre-sciences-recherche-et-societe-u
 to = "/articles/2024-06-03-le-dialogue-entre-sciences-recherche-et-societe-une-question-de-communication-publique/"
 
 [[redirects]]
+from = "/numeros/2026-parole-publique-n-34-1/index.html"
+to = "/numeros/2026-parole-publique-n35/"
+
+[[redirects]]
 from = "/equipe/david-chavalarias/index.html"
 to = "/personnes/david-chavalarias/"
 
